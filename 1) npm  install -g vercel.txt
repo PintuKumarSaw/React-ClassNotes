@@ -1,0 +1,9 @@
+1) npm  install -g vercel
+2)npm run build   
+3) vercel build
+4)vercel
+ 
+Account Open  then
+email :--pintusaw95084@gmail.com
+
+5)vercel --prod

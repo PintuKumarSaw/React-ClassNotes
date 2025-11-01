@@ -1,0 +1,45 @@
+position----->
+
+position
+position property controls how an element is placed in document flow and what its position relative to ,it work with combination of top right bottom left z index
+1- Static
+*default position allocated to all elements
+*element stays in normal html flow based on html organ
+2-Relative 
+*keeps element in the flow buts lets u shift in relative towards in original position 
+*Often Used in parent containers for positioning absolute children
+
+----------------------------------------------------------
+
+ **Static Position
+- It keeps element according to the normal flow of document.
+- It is not effected by left, right, top and bottom values.
+- It is the default position for element.
+- It will not move from its position.
+
+---------------------------------------------------------- 
+** Relative Position
+- It removes the element from normal flow.
+- But it keeps the element with relative to the parent.
+- Relative is the position defined for parent element.
+- So that it can keep all its child elements within the context of parent. 
+
+-------------------------------------------
+ 
+
+ **Absolute Position
+- It removes element from normal flow of document.
+- It can be placed at any position using left, right, top and bottom value.
+- It keeps the element attached to the content in page.
+- Hence it scrolls | moves along with content. 
+
+---------------------------------------
+ Fixed Position
+- It remove element from its normal flow.
+- You can keep element at any position using left, right, top and bottom values.
+- It keeps your element attached to page not to content.
+- Hence it is locked with scrolling. It will not move along with content in page. 
+----------------------------------------------------
+Sticky Position
+- It keeps element according to normal flow of document.
+- It can stick the element to page after reaching specific units, which are defined by using left, right, top or bottom.

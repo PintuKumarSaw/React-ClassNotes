@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="../node_modules/react/umd/react.development.js"></script>
+    <script src="../node_modules/react-dom/umd/react-dom.development.js"></script>
+    <script src="../node_modules/@babel/standalone/babel.js"></script>
+    <style>
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .Frm-group{
+            padding: 20px;
+            border:1px solid gray;
+            border-radius: 10px;
+           
+
+        }
+        dt{
+            margin: 10px;
+        }
+
+    </style>
+
+    <script type="text/babel">
+        function Login() {
+            return (
+                <div className="container">
+                    <form className="Frm-group">
+                        <h2>Login Page</h2>
+                        <dl>
+                            <dt>Username</dt>
+                            <dd><input type="text" /></dd>
+                            <dt>Password</dt>
+                            <dd><input type="password" /></dd>
+                            <br/>
+                            <button>Login</button>
+
+                        </dl>
+                    </form>
+                </div>
+            )
+
+        }
+
+        ReactDOM.render(<section>
+            <Login />
+        </section>,
+            document.getElementById("root")
+
+        );
+
+    </script>
+</head>
+
+<body>
+    <noscript>Please enable JavaScript on your browser</noscript>
+    <div id="root"></div>
+
+
+</body>
+
+</html>

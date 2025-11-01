@@ -1,0 +1,107 @@
+\documentclass[a4paper,9pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome}
+\usepackage{xcolor}
+\usepackage{ulem}
+\usepackage{titling}
+
+%---------- Page style ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\footskip}{6pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+%---------- Font & Color ----------
+\definecolor{mygray}{gray}{0.25}
+\definecolor{myblue}{RGB}{0,102,204}
+
+%---------- Section formatting ----------
+\newcommand{\sectionline}{
+  \vspace{-3pt}\noindent\rule{\linewidth}{0.4pt}\vspace{2pt}
+}
+
+\titleformat{\section}
+  {\bfseries\color{myblack}\large}
+  {}
+  {0em}
+  {\vspace{-8pt}\\[-3pt]\sectionline}
+
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+\setlist[itemize]{noitemsep, topsep=2pt, left=1em}
+
+%---------- Header ----------
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{PINTU KUMAR SAW}}\\[-2pt]
+    \faPhone\ +91 9508417626 \quad
+    \href{mailto:pintusaw95084@gmail.com}{\faEnvelope\ pintusaw95084@gmail.com} \\
+    Mumbai, Maharashtra \quad
+    \href{https://www.linkedin.com/in/pintu-kumar-652066303}{\faLinkedinSquare\ LinkedIn} \quad
+    \href{https://github.com/PintuKumarSaw}{\faGithub\ GitHub} \quad
+    \href{https://pintu-kumar.vercel.app/}{\faGlobe\ Portfolio}
+\end{center}
+
+
+
+%---------- Career Objective ----------
+\section*{Career Objective}
+Full Stack Developer skilled in React.js, HTML, CSS, JavaScript, Java, MySQL, and MongoDB. Experienced in building responsive web apps with reusable components, shopping carts, wishlists, and routing. Seeking opportunities to contribute to innovative software solutions.
+
+%---------- Education ----------
+\section*{Education}
+\textbf{Bachelor of Computer Application (BCA)}, Ranchi University, Ranchi \hfill \textit{July 2021 – June 2025} \\
+CGPA: 8.8 \\[1pt]
+\textbf{Intermediate of Science (I.Sc)}, Kisan Mazdoor Inter College, Hazaribagh \hfill \textit{June 2019 – April 2021} \\
+Percentage: 66.2\% \\[1pt]
+\textbf{Masters in Java Full Stack Developer}, IT Vedant Education Pvt. Ltd. \hfill \textit{July 2025 – Present}
+
+%---------- Technical Skills ----------
+\section*{Technical Skills}
+\textbf{Programming Languages:} Java, JavaScript, Python, C \\
+\textbf{Frameworks \& Libraries:} React.js, Bootstrap, Spring Boot \\
+\textbf{Web Technologies:} HTML5, CSS3, REST APIs, JSON, AJAX \\
+\textbf{Database:} MySQL, Oracle, MongoDB \\
+\textbf{Tools \& Platforms:} Git, GitHub, VS Code, Postman \\
+\textbf{Cloud:} AWS, Vercel, Netlify
+
+%---------- Projects ----------
+\section*{Projects}
+\textbf{Shop E-Commerce } \hfill \href{https://shop-e-commerce-chi.vercel.app/}{[Live Link]}\\[2pt]
+Developed a complete e-commerce platform using React.js with reusable components for product listings, navigation, and cart features. Integrated wishlist, price comparison, and React Router for seamless user experience. Styled with Bootstrap and CSS for a fully responsive interface.
+
+\vspace{4pt}
+
+\textbf{Course Provider} \hfill \href{https://courseprovide.netlify.app}{[Live Link]}\\[2pt]
+I built a fully responsive educational website using HTML, CSS, and Bootstrap with sections for Home, About, Courses, and Contact. The site features a fixed navigation bar for smooth browsing and a functional contact form with validation. Designed with a modern, mobile-friendly layout, it uses Bootstrap components like cards and buttons to ensure consistency and performance. This project demonstrates my front-end development skills and focus on responsive, user-friendly design.
+
+\vspace{4pt}
+
+\textbf{Movie Website} \hfill \href{https://moviemaniac-three.vercel.app/}{[Live Link]}\\[2pt]
+Created a movie platform displaying Popular, Upcoming, and Top Rated films with filtering options by rating and date. Built using React for dynamic rendering and efficient state management, enhancing user interaction and performance. Added Favorites functionality and designed a modern, responsive UI with Bootstrap and CSS. This project showcases my React and front-end development skills focused on interactivity and responsive design.
+
+%---------- Internship ----------
+\section*{Internship}
+\textbf{Web Development Intern – BRIZTECH INFOSYSTEMS PVT. LTD., Ranchi} \hfill \textit{March – May 2025}\\[-3pt]
+Worked on front-end development using HTML5, CSS3, JavaScript, and Bootstrap (MERN stack). Collaborated in building responsive and interactive user interfaces.
+
+%---------- Certifications ----------
+\section*{Certifications}
+\begin{itemize}
+    \item Web Development – Apna College
+    \item One Day Industrial Visit – Codezeal
+\end{itemize}
+
+%---------- Languages ----------
+\section*{Languages}
+English, Hindi
+
+\end{document}
